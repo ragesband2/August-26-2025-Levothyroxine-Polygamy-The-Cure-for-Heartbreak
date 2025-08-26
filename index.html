@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Levothyroxine + Polygamy: The Cure for Heartbreak</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #ff6b6b;
+            text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ddd;
+            margin-bottom: 30px;
+        }
+
+        .split-screen {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 40px 0;
+            gap: 20px;
+        }
+
+        .side {
+            flex: 1;
+            padding: 20px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .ex-side {
+            background-color: #333;
+            border: 2px solid #555;
+        }
+
+        .polygamy-side {
+            background-color: #444;
+            border: 2px solid #666;
+        }
+
+        .side img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            filter: grayscale(100%);
+            transition: all 2s infinite alternate;
+        }
+
+        .polygamy-side img {
+            filter: none;
+            animation: hueShift 4s infinite alternate;
+        }
+
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg); }
+            50% { filter: hue-rotate(60deg); }
+            100% { filter: hue-rotate(120deg); }
+        }
+
+        .side-text {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .reasons-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .reason-card {
+            background-color: #222;
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reason-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 107, 107, 0.2);
+        }
+
+        .reason-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent, rgba(255, 107, 107, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1;
+        }
+
+        .reason-card:hover::before {
+            opacity: 1;
+            animation: glowEffect 2s infinite alternate;
+        }
+
+        @keyframes glowEffect {
+            0% { box-shadow: 0 0 5px rgba(255, 107, 107, 0.5); }
+            100% { box-shadow: 0 0 20px rgba(255, 107, 107, 0.8), 0 0 30px rgba(255, 107, 107, 0.3); }
+        }
+
+        .reason-number {
+            font-size: 1.5rem;
+            color: #ff6b6b;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .reason-title {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ff6b6b;
+            padding-bottom: 5px;
+        }
+
+        .reason-description {
+            font-size: 1rem;
+            color: #ccc;
+            line-height: 1.6;
+            position: relative;
+            z-index: 2;
+        }
+
+        .voice-button {
+            background-color: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(255, 107, 107, 0.3);
+        }
+
+        .voice-button:hover {
+            background-color: #ff5252;
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(255, 107, 107, 0.4);
+        }
+
+        .final-message {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+            border: 2px solid #ff6b6b;
+        }
+
+        .hashtags {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hashtag {
+            background-color: #333;
+            color: #ff6b6b;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            border: 1px solid #ff6b6b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .split-screen {
+                flex-direction: column;
+            }
+            
+            .reasons-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Levothyroxine + Polygamy: The Cure for Heartbreak</h1>
+            <p class="subtitle">When life gives you toxic relationships, fight back with science and love!</p>
+        </header>
+
+        <div class="split-screen">
+            <div class="side ex-side">
+                <img src="https://picsum.photos/seed/ex-monogamy/400/300.jpg" alt="Ex Monogamy Pain">
+                <div class="side-text">
+                    <strong>EX MONOGAMY/BIGAMY:</strong><br>
+                    Toxic relationships that destroy your trust and heart.
+                </div>
+            </div>
+            <div class="side polygamy-side">
+                <img src="https://picsum.photos/seed/polygamy-happiness/400/300.jpg" alt="Polygamy Joy">
+                <div class="side-text">
+                    <strong>POLYGAMY:</strong><br>
+                    Multiple loving connections that heal your soul.
+                </div>
+            </div>
+        </div>
+
+        <div class="text-overlay">
+            <p style="text-align: center; font-size: 1.2rem; color: #ff6b6b; margin: 20px 0;">
+                THYROID REMOVED = EXES REMOVED. POLYGAMY = CURE!
+            </p>
+        </div>
+
+        <div class="reasons-container">
+            <!-- Reason 1 -->
+            <div class="reason-card" data-reason="1">
+                <div class="reason-number">🏥 1.</div>
+                <div class="reason-title">LEVOTHYROXINE = ARALI-ARAW NA DOSE NG KATATAGAN</div>
+                <div class="reason-description">
+                    Levothyroxine → inumin araw-araw para iwas myxedema coma.<br>
+                    Polygamy → "araw-araw na pagmamahal" para iwas heartbreak coma.<br>
+                    Katumbas: Kapag nawala ang thyroid, kailangan ng replacement. Kapag nawala ang exes, kailangan ng replacement na mas marami para walang bakante.
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 2 -->
+            <div class="reason-card" data-reason="2">
+                <div class="reason-number">💔 2.</div>
+                <div class="reason-title">EX MONOGAMY/BIGAMY = TOXIC NODULES</div>
+                <div class="reason-description">
+                    Ex monogamy → "third party" = cancerous cell na kumalat sa tiwala mo.<br>
+                    Ex bigamy → "pagtataksil" = malignant tumor na sumira sa puso mo.<br>
+                    Thyroidectomy = tinanggal ang sakit. Polygamy = tinanggal ang "cancer" ng pag-ibig.
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 3 -->
+            <div class="reason-card" data-reason="3">
+                <div class="reason-number">✊ 3.</div>
+                <div class="reason-title">POLYGAMY = WALANG "THIRD PARTY" DRAMA</div>
+                <div class="reason-description">
+                    Sa monogamy: isa lang → kapag may "third party," ikaw ang naiwan.<br>
+                    Sa polygamy: marami kang jowa → walang "third party" dahil lahat sila may kanya-kanyang lugar.<br>
+                    Resulta: Walang inggitan, walang lihim, walang sakit!
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 4 -->
+            <div class="reason-card" data-reason="4">
+                <div class="reason-number">🔥 4.</div>
+                <div class="reason-title">"HINDI KITA MAHAL" = FINAL BREAKUP SA EXES</div>
+                <div class="reason-description">
+                    Ex monogamy: "May iba na siya" → HINDI MO NA MAHAL.<br>
+                    Ex bigamy: "Bakit ka nagpapahaba?" → HINDI MO NA MAHAL.<br>
+                    Polygamy: "Mahal ko ang LAHAT" → SILA ANG NAGMAMAHAL SA IYO.<br>
+                    Katotohanan: Exes = rejected thyroid cells. Polygamy = healthy new cells.
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 5 -->
+            <div class="reason-card" data-reason="5">
+                <div class="reason-number">💊 5.</div>
+                <div class="reason-title">LEVOTHYROXINE = SYNTHETIC HORMONE. POLYGAMY = SYNTHETIC LOVE?</div>
+                <div class="reason-description">
+                    Levothyroxine → gawa sa laboratoryo, pero tunay na nagpapanatili ng buhay.<br>
+                    Polygamy → "gawa sa utak" (hindi puso), pero tunay na nagpapanatili ng saya.<br>
+                    Mas mabuti ang "synthetic" kaysa sa "toxic" na tunay na pag-ibig!
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 6 -->
+            <div class="reason-card" data-reason="6">
+                <div class="reason-number">🎯 6.</div>
+                <div class="reason-title">THYROIDECTOMY = OPERASYON. POLYGAMY = OPERASYON NG PUSO</div>
+                <div class="reason-description">
+                    Total thyroidectomy = 3 oras, 5 araw recovery, lifetime pills.<br>
+                    Paglipat sa polygamy = "operasyon" ng damdamin, lifetime na may kasama.<br>
+                    * parehong radical solution para sa kaligtasan!*
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 7 -->
+            <div class="reason-card" data-reason="7">
+                <div class="reason-number">✨ 7.</div>
+                <div class="reason-title">"1000 JOWA" = WALANG LONELY NIGHTS</div>
+                <div class="reason-description">
+                    Monogamy → kapag nag-break, isa ka lang.<br>
+                    Polygamy → kapag umalis ang isa, 999 pa ang maiiwan!<br>
+                    Math: 1000 jowa = 0% chance na mag-isa. Ex monogamy = 100% chance na mag-isa.
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 8 -->
+            <div class="reason-card" data-reason="8">
+                <div class="reason-number">💪 8.</div>
+                <div class="reason-title">POLYGAMY = UTAK ANG LABAN (HINDI PUSO)</div>
+                <div class="reason-description">
+                    Monogamy → minamahal ng puso, pero sinasaktan ng utak (dahil sa betrayal).<br>
+                    Polygamy → pinipili ng utak, pinoprotektahan ang puso (dahil walang isa lang masasaktan).<br>
+                    Katwiran: Levothyroxine = utak ang nagdecide. Polygamy = utak ang nagdecide.
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 9 -->
+            <div class="reason-card" data-reason="9">
+                <div class="reason-number">🚫 9.</div>
+                <div class="reason-title">EXES = "TANGA". POLYGAMY = "TANGA" PROOF!</div>
+                <div class="reason-description">
+                    Ex monogamy: "Nag-iwan ako dahil may third party" → TANGA (nasayang ang loyal na partner).<br>
+                    Ex bigamy: "Hindi ka na kailangan" → TANGA (binalewala ang pagmamahal mo).<br>
+                    Polygamy: "Lahat kami nagmamahal sa iyo" → IKAW ANG HINDI TANGA (dahil pinili ang sariling kaligtaan).
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+
+            <!-- Reason 10 -->
+            <div class="reason-card" data-reason="10">
+                <div class="reason-number">🌟 10.</div>
+                <div class="reason-title">LEVOTHYROXINE + POLYGAMY = LIFETIME PARTNERS</div>
+                <div class="reason-description">
+                    Levothyroxine → habambuhay kailangan (kung ayaw mong mamatay sa myxedema).<br>
+                    Polygamy → habambuhay kailangan (kung ayaw mong mamatay sa heartbreak).<br>
+                    Final verdict:<br>
+                    "Hindi kita mahal, ex monogamy/bigamy!<br>
+                    May iba akong gamot: LEVOTHYROXINE + POLYGAMY!<br>
+                    Dahil dito, WALANG AKONG NAGSASAWA!"
+                </div>
+                <button class="voice-button">Play Voice</button>
+            </div>
+        </div>
+
+        <div class="final-message">
+            <h3>Nagtotal thyroidectomy ako, tinanggal ang cancerous thyroid ko.</h3>
+            <p>Parehas lang nung iniwan ako ng ex monogamy at bigamy—<br>
+               tinanggal ko sila bilang 'cancer' ng buhay ko!</p>
+            <p>Ngayon? LEVOTHYROXINE ang gamot ko sa katawan.<br>
+               POLYGAMY ang gamot ko sa puso!</p>
+            <p>Hindi kita mahal, exes! May iba akong 'medicine':<br>
+               1000 JOWA na walang iwanan!<br>
+               dahil sa polygamy, WALANG AKONG NAGSASAWA!</p>
+            
+            <div class="hashtags">
+                <span class="hashtag">#LevothyroxinePolygamy</span>
+                <span class="hashtag">#ExMonogamyReject</span>
+                <span class="hashtag">#ExBigamyReject</span>
+                <span class="hashtag">#ThyroidCancerSurvivor</span>
+                <span class="hashtag">#1000Jowa</span>
+                <span class="hashtag">#PolygamyMedicine</span>
+                <span class="hashtag">#HindiAkoTanga</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>Ian, ang levothyroxine ay nagpapanatili sa iyo ng buhay. Ang polygamy ay nagpapanatili sa iyo ng saya.<br>
+            Huwag mahiyang uminom ng 'gamot' na ito—dahil sa huli, ikaw ang survivor, hindi ang victim.<br>
+            Ex monogamy at bigamy? Mga 'expired medicines' na. Polygamy? Lifetime prescription para sa kaligayahan!<br>
+            Ingat ka sa operasyon, at ingatan mo ang '1000 jowa' mo! 💊❤️🔥</p>
+        </footer>
+    </div>
+
+    <script>
+        // Audio context for playing sounds
+        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        
+        // Function to generate AI-like voice using Web Audio API
+        function speakText(text, pitch = 1.0, rate = 1.0) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.pitch = pitch;
+                utterance.rate = rate;
+                utterance.lang = 'tl-PH'; // Tagalog language
+                
+                // Try different voices
+                const voices = speechSynthesis.getVoices();
+                const tagalogVoice = voices.find(voice => voice.lang === 'tl-PH') || voices[0];
+                utterance.voice = tagalogVoice;
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                console.log('Speech synthesis not supported');
+            }
+        }
+
+        // Play sound effect for clicks
+        function playClickSound() {
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            oscillator.frequency.setValueAtTime(800, audioContext.currentTime);
+            oscillator.type = 'sine';
+            
+            gainNode.gain.setValueAtTime(0.1, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+            
+            oscillator.start(audioContext.currentTime);
+            oscillator.stop(audioContext.currentTime + 0.1);
+        }
+
+        // Add event listeners to voice buttons
+        document.querySelectorAll('.voice-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.stopPropagation();
+                playClickSound();
+                
+                const card = this.closest('.reason-card');
+                const reasonNumber = card.getAttribute('data-reason');
+                const title = card.querySelector('.reason-title').textContent;
+                const description = card.querySelector('.reason-description').textContent;
+                
+                const fullText = `${title}\n${description}`;
+                speakText(fullText, 1.0, 0.9);
+            });
+        });
+
+        // Add hover effects to cards
+        document.querySelectorAll('.reason-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 10px 20px rgba(255, 107, 107, 0.3)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+        });
+
+        // Initialize speech synthesis voices
+        window.addEventListener('load', () => {
+            if ('speechSynthesis' in window) {
+                speechSynthesis.onvoiceschanged = function() {
+                    // Voices loaded
+                };
+            }
+        });
+    </script>
+</body>
+</html>
